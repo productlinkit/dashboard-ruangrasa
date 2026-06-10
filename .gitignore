@@ -1,0 +1,21 @@
+# Nuxt / Nitro
+.nuxt
+.output
+.data
+dist
+
+# deps
+node_modules
+
+# env — SENGAJA DI-PUSH atas permintaan pemilik repo.
+# ⚠️ .env berisi SECRET. Pastikan repo ini PRIVATE.
+# (baris .env di-ignore sengaja TIDAK diaktifkan)
+
+# logs & os
+*.log
+.DS_Store
+
+# editor / tooling
+.qodo
+.claude
+.backup-nextjs
